@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=block">
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:transparent;font-family:"Open Sans",sans-serif}
+.all{width:960px;height:790px;border-radius:20px;overflow:hidden;position:relative;background:#1b1b21}
+.glow{position:absolute;inset:0 0 480px;background:radial-gradient(46% 90% at 50% 60%,rgba(255,255,255,.09),transparent 70%)}
+.wm{position:absolute;left:0;right:0;top:62px;text-align:center;font-size:136px;font-weight:700;letter-spacing:-.045em;line-height:.82;color:#f4f5f9}
+.tag{position:absolute;left:0;right:0;top:216px;text-align:center;font-size:22px;color:#f4f5f9}
+.case{position:absolute;left:0;right:0;top:310px;bottom:0;background:linear-gradient(rgba(255,255,255,.3),transparent 9px),url(@@SLOT@@/site/docs/assets/footer-plastic.png)}
+.well{position:absolute;top:32px;width:276px;height:170px;border-radius:12px;background:#0a0a0c;box-shadow:inset 0 6px 10px #000,0 1.5px 0 rgba(255,255,255,.14)}
+.well:after{content:"";position:absolute;left:50%;bottom:-17px;width:76px;height:18px;transform:translateX(-50%);border-radius:0 0 38px 38px/0 0 17px 17px;background:#0a0a0c;box-shadow:0 1.5px 0 rgba(255,255,255,.14)}
+.cart{position:absolute;left:6px;top:6px;width:264px;height:155.5px;filter:drop-shadow(0 4px 3px rgba(0,0,0,.7));z-index:2}
+.cart>img{width:100%;display:block}
+.lb{position:absolute;left:13.6%;top:24.2%;width:72.6%;height:63%;border-radius:6px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.n{font-size:42px;font-weight:700;letter-spacing:-.045em;line-height:1;white-space:nowrap;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+.n i{font-style:normal;font-weight:300;letter-spacing:-.03em}
+.c{font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin-top:9px;opacity:.95;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.slot .lb{background:linear-gradient(97deg,#2b1466,#6a45cf 60%,#a48bee)}
+
+@font-face{font-family:NoSmear;src:url(@@SLOT@@/crates/slot-ui/assets/NoSmear.ttf)}
+.pico .lb{background:linear-gradient(97deg,#1d3a52,#4b7c9f 60%,#9cc6e0)}
+.hand{font-family:NoSmear;color:#1c1c22;font-size:43px;line-height:.95;text-align:center;transform:rotate(-3deg)}
+.guide .lb,.discord .lb{background:linear-gradient(160deg,#2a2a31,#121216);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9a9ba8;margin-bottom:7px}
+.v{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.05;color:#f4f5f9}
+.studio .lb{background:none;box-shadow:none}.hand{color:rgb(18,18,22);font-size:44px;opacity:.94}</style>
+<div class="all"><div class="glow"></div><div class="wm">slot.</div><div class="tag">Bespoke, cartridge-centric frontends for retro handhelds.</div><div class="case"><div class="well slot" style="left:28px;top:32px"><div class="cart"><img src="@@SHELL_slot@@"><div class="lb"><div class="n">slot.</div><div class="c">The OG</div></div></div></div><div class="well pico" style="left:342px;top:32px"><div class="cart"><img src="@@SHELL_pico@@"><div class="lb"><div class="n">slot. <i>pico</i></div><div class="c">DS Pico Flashcart</div></div></div></div><div class="well studio" style="left:656px;top:32px"><div class="cart"><img src="@@SHELL_studio@@"><div class="lb"><div class="hand">cart studio</div></div></div></div><div class="well guide" style="left:185px;top:252px"><div class="cart"><img src="@@SHELL_guide@@"><div class="lb"><div class="k">read the</div><div class="v">Guide</div></div></div></div><div class="well discord" style="left:499px;top:252px"><div class="cart"><img src="@@SHELL_discord@@"><div class="lb"><div class="k">chat on</div><div class="v">Discord</div></div></div></div></div></div>
